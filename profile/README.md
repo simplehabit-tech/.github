@@ -12,4 +12,4 @@ We develop applications and games.
 
 ## Our name
 
-Blow on a dandelion and a wish is set in motion. That's the idea behind our name and our logo.
+Blow on a dandelion and a wish is set in motion.
