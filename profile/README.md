@@ -1,13 +1,15 @@
-# SimpleHabit Tech
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/motionwish-technologies/.github/main/profile/assets/motionwish-horizontal-on-dark.svg">
+  <img alt="Motionwish Technologies" src="https://raw.githubusercontent.com/motionwish-technologies/.github/main/profile/assets/motionwish-horizontal-color.svg" width="420">
+</picture>
 
-A focused, minimalist approach to building better daily habits through simple technology.
+We develop applications and games.
 
-## About
+## What we do
 
-**SimpleHabit Tech** is dedicated to creating lightweight, distraction-free tools that help you build, track, and maintain positive routines without the clutter of overly complex productivity apps.
+* **Applications**: software for everyday use.
+* **Games**: play, made with care.
 
-## Core Principles
+## Our name
 
-* **Simplicity First** — Less friction means more consistency.
-* **Privacy Focused** — Your habits and data belong to you.
-* **Built for Speed** — Fast, reliable, and effortless to use every day.
+Blow on a dandelion and a wish is set in motion. That's the idea behind our name and our logo.
